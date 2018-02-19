@@ -16,3 +16,6 @@
 * **Dashboards**
 * **Pivot**
 * **Data model**
+
+### Splunk Users
+![](https://github.com/zekelabs/splunk-tutorial/blob/master/splunk-usersd.png)
