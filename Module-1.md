@@ -11,11 +11,17 @@
 * You can use the search processing language or the interactive pivot feature to create reports and visualizations.
 
 ### Features
-* **Indexing**	
-* **Alerts**	
-* **Dashboards**
-* **Pivot**
-* **Data model**
+* Indexing	
+* Alerts	
+* Dashboards
+* Pivot
+* Data model
+
+### Components
+* Apps
+* Forwarder
+* Indexer
+* Search Head
 
 ### Splunk Users
 ![](https://github.com/zekelabs/splunk-tutorial/blob/master/splunk-usersd.png)
