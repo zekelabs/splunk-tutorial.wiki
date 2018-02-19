@@ -1,5 +1,7 @@
 ### What is Splunk Enterprise
 
+***
+
 ![](https://github.com/zekelabs/splunk-tutorial/blob/master/splunk-whatis.png)
 
 * Splunk Enterprise is a software product that enables you to search, analyze, and visualize the machine-generated data gathered from the websites, applications, sensors, devices, and so on, that comprise your IT infrastructure or business.
