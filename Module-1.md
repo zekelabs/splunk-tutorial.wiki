@@ -36,6 +36,25 @@
 * Unparsed ( UF/HF )
 * Parsed ( HF )
 
-### Architecture
+### Data Consolidation
 
 ![](http://docs.splunk.com/images/thumb/7/70/30_admin13_forwardreceive-dataforward_60.png/700px-30_admin13_forwardreceive-dataforward_60.png)
+
+### Load Balancing
+
+![](http://docs.splunk.com/images/thumb/3/35/30_admin13_forwardreceive-balance_60.png/700px-30_admin13_forwardreceive-balance_60.png)
+
+### Routing & Filtering ( Only by heavy forwarder )
+
+![](http://docs.splunk.com/images/thumb/b/be/30_admin13_forwardreceive-datarouting_60.png/700px-30_admin13_forwardreceive-datarouting_60.png)
+
+### Forwarder & Indexer Cluster
+
+![](http://docs.splunk.com/images/thumb/5/58/Simplified_basic_cluster_60.png/700px-Simplified_basic_cluster_60.png)
+
+### Forward to non-Splunk System
+
+![](http://docs.splunk.com/images/thumb/6/63/30_admin13_forwardreceive-thirdparty_60.png/700px-30_admin13_forwardreceive-thirdparty_60.png)
+
+### Intermediate forwarding
+This kind of setup is useful when, for example, you have many hosts in different geographical regions and you want to send data from those forwarders to a central host in that region before forwarding the data to an indexer. All forwarder types can act as an intermediate forwarder.
