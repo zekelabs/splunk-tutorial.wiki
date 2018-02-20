@@ -25,3 +25,17 @@
 
 ### Splunk Users
 ![](https://github.com/zekelabs/splunk-tutorial/blob/master/splunk-usersd.png)
+
+### Types of forwarders
+* Universal Forwarder
+* Heavy Forwarder
+* Light Forwarder ( deprecated )
+
+### Types of forwarder data
+* Raw ( UF )
+* Unparsed ( UF/HF )
+* Parsed ( HF )
+
+### Architecture
+
+![](http://docs.splunk.com/images/thumb/7/70/30_admin13_forwardreceive-dataforward_60.png/700px-30_admin13_forwardreceive-dataforward_60.png)
