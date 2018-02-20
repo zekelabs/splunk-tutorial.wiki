@@ -58,3 +58,23 @@
 
 ### Intermediate forwarding
 This kind of setup is useful when, for example, you have many hosts in different geographical regions and you want to send data from those forwarders to a central host in that region before forwarding the data to an indexer. All forwarder types can act as an intermediate forwarder.
+
+### Splunk Enterprise licensing
+* Splunk Enterprise licenses specify how much data you can index per calendar day (from midnight to midnight by the clock on the license master).
+* Either licences are installed locally
+* A splunk Enterprise instances as a license master and set up a license pool from which other indexers, configured as license slaves, can draw.
+* Connection between licensing server & slaves are important, otherwise features will be limited
+
+### Splunk Enterprise licenses
+* No-enforcement license
+* Enterprise trial license
+* Sales trial license
+* Dev/Test licenses
+
+#### Free licence 
+* Multiple user accounts and role-based access controls
+* Distributed search
+* Forwarding in TCP/HTTP formats (you can forward data to other Splunk software instances, but not to non-Splunk software instances)
+* Deployment management (including for clients)
+* Alerting/monitoring
+* Authentication and user management, including native authentication, LDAP, and scripted authentication.
