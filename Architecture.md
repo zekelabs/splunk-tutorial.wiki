@@ -87,4 +87,15 @@ This kind of setup is useful when, for example, you have many hosts in different
 
  ![](http://docs.splunk.com/images/thumb/b/b9/Small_enterprise_deployment.png/700px-Small_enterprise_deployment.png)
 
-PS : Index Clusters & Search Head Clusters
+### Index Clusters & Search Head Clusters
+* Horizontal scaling
+* High Availability
+* No single point of failure
+
+### Splunk Data Pipeline
+* Input - Breaks into 64K blocks - add metadata to each block ( host, source, source type ) 
+* Parsing - Breaks data into individual streams
+* Indexing
+* Search
+
+![](http://docs.splunk.com/images/5/5e/Datapipeline1_60.png)
