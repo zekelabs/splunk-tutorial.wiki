@@ -9,7 +9,7 @@
 * Point-and-click analytics to empower business users
 
 ### What are Apps
-* Connection of Splunk config files
+![](https://github.com/zekelabs/splunk-tutorial/blob/master/app.png)
 
 ### What are add-ons
-
+![](https://github.com/zekelabs/splunk-tutorial/blob/master/add-on.png)
