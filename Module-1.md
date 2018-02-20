@@ -78,3 +78,13 @@ This kind of setup is useful when, for example, you have many hosts in different
 * Deployment management (including for clients)
 * Alerting/monitoring
 * Authentication and user management, including native authentication, LDAP, and scripted authentication.
+
+### Scaling Splunk
+#### Key Functions 
+* It ingests data from files, the network, or other sources. - Data Input - Forwarders
+* It parses and indexes the data. Responses to search request from Search Head. - Indexing - Indexers
+* It runs searches on the indexed data. - Search - Search Heads
+
+ ![](http://docs.splunk.com/images/thumb/b/b9/Small_enterprise_deployment.png/700px-Small_enterprise_deployment.png)
+
+PS : Index Clusters & Search Head Clusters
