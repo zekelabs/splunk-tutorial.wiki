@@ -28,3 +28,11 @@
 
 13. sort & transaction
 
+### On Homework dataset
+* source="homeworkdataset.csv" domain =* type=fail* OR lock* | table _time domain type usr
+* source="homeworkdataset.csv" domain =* type=fail* OR lock* |  eval time=strftime( _time, "%H:%M" ) | table time domain
+
+### Search Modes
+* Fast Mode
+* Smart Mode
+* Verbose Mode
