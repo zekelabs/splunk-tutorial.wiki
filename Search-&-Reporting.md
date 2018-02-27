@@ -25,3 +25,6 @@
 
 #### IpLocation
 * `index=main sourcetype="access_combined" | iplocation clientip | fillnull value="Unknown" City,Country,Region | replace "" with "Unknown" in City,Country,Region | stats count by JSESSIONID,clientip,City, Country, Region | fields clientip, City, Region, Country`
+
+#### Showing vistors in map
+* `index=main sourcetype="access_combined" clientip="$ip$"| iplocation clientip | fillnull value="Unknown" Country | search City="$city$" Region="$region$" Country="$country$" | stats count by Country | fields Country, count | geom geo_countries featureIdField=Country`
