@@ -24,4 +24,4 @@
 * `index=main sourcetype=log4j perfType="MEMORY" | eval mem_used_pc= round((mem_used/mem_total)*100,2) | eval mem_available_pc= 100-mem_used_pc | timechart span=15m avg(mem_used_pc) avg(mem_available_pc)`
 
 #### IpLocation
-* `index=main sourcetype="access_combined"  clientip="97.187.2.217" | iplocation clientip | fillnull value="Unknown" City,Country,Region | replace "" with "Unknown" in City,Country,Region | search City=Unknown`
+* `index=main sourcetype="access_combined" | iplocation clientip | fillnull value="Unknown" City,Country,Region | replace "" with "Unknown" in City,Country,Region | stats count by JSESSIONID,clientip,City, Country, Region | fields clientip, City, Region, Country`
