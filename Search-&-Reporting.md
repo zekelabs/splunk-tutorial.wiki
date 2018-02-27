@@ -20,5 +20,8 @@
 #### Top Viewed Products
 * `index=_* OR index=* sourcetype=access_combined uri_path="/viewItem" OR uri_path="/addItem" status=200 | dedup JSESSIONID uri_path item | chart count(eval(uri_path="/viewItem")) as view, count(eval(uri_path="/addItem")) as add by item | sort - view | head 10`
 
-### Application Memory Usage
+#### Application Memory Usage
 * `index=main sourcetype=log4j perfType="MEMORY" | eval mem_used_pc= round((mem_used/mem_total)*100,2) | eval mem_available_pc= 100-mem_used_pc | timechart span=15m avg(mem_used_pc) avg(mem_available_pc)`
+
+#### IpLocation
+* `index=main sourcetype="access_combined"  clientip="97.187.2.217" | iplocation clientip | fillnull value="Unknown" City,Country,Region | replace "" with "Unknown" in City,Country,Region | search City=Unknown`
