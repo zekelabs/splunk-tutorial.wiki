@@ -1,0 +1,2 @@
+#### Alerting on abnormal web page response times
+* `index=_* OR index=* sourcetype=access_combined | stats max(response) as MAX by uri_path | join uri_path [ search earliest=-4h sourcetype=access_combined index=main | stats avg(response) AS AVG by uri_path] | eval MAG=round(MAX/AVG)`
