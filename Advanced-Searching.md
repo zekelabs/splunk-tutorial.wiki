@@ -3,3 +3,6 @@
 
 #### Calculating avg execution time for web req
 * `index=main sourcetype="access_combined" | join JSESSIONID usetime=true earlier=false [ search index=main sourcetype=log4j | transaction threadId maxspan=5m | eval JSESSIONID=sessionId ]`
+
+#### Analyzing relationship of web requests
+* `index=main sourcetype="access_combined" NOT status=200 | associate uri status`
